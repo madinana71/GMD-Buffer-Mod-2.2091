@@ -19,7 +19,7 @@ jobs:
 
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
-        with:
+        with: sdk: latest
           combine: true
           target: Win64
           # The bindings repo's main branch is mid-update for a newer GD
