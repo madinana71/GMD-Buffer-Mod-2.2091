@@ -1,5 +1,5 @@
 {
-    "geode": "6.0.0-alpha.1",
+    "geode": ">=6.0.0",
     "gd": {
         "win": "2.2091"
     },
@@ -65,7 +65,7 @@
         "sec-fly": {
             "type": "title",
             "name": "Flying modes",
-            "description": "Ship, UFO, swing and wave.\n\nThere is no ground to wait for here, so these windows work differently. In ship, UFO and swing, a very quick tap is made to last at least this long, so fast taps come out the same length every time. In wave, the window is used by the Wave Mode you pick."
+            "description": "Ship, UFO, swing and wave.There is no ground to wait for here, so these windows work differently. In ship, UFO and swing, a very quick tap is made to last at least this long, so fast taps come out the same length every time. In wave, the window is used by the Wave Mode you pick."
         },
         "ship-ticks": {
             "type": "int",
